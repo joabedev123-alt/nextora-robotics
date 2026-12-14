@@ -9,3 +9,5 @@ tmp-photos
 next-env.d.ts
 .vercel
 tsconfig.tsbuildinfo
+.env*
+!.env.example
