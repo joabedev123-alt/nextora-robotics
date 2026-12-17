@@ -18,6 +18,8 @@ export const industries = [
 ] as const;
 
 export const serviceOptions = [
+  "Automotive Paint Robot Programming",
+  "Cobot Finishing (Sanding, Polishing, Sealing)",
   "Robotics & Inspection",
   "Industrial Robotics Integration & Programming",
   "Machine Vision & Automated Quality Inspection",
@@ -43,6 +45,7 @@ export const en = {
     industries: "Industries",
     capabilities: "Capabilities",
     projects: "Projects",
+    paint: "Paint Robotics",
     about: "About",
     careers: "Careers",
     contact: "Contact",
@@ -52,20 +55,80 @@ export const en = {
     solutionsMenu: "Solution groups",
   },
   hero: {
-    eyebrow: "Industrial Robotics & Automation",
-    title: "Engineering the Next Era of Industrial Intelligence.",
+    eyebrow: "Automotive Paint Line Robotics",
+    title: "Flawless Finish. Programmed to Perfection.",
     subtitle:
-      "Transforming industries through robotics, intelligent automation and advanced engineering solutions.",
-    primary: "Let’s Automate Your Future",
-    secondary: "Explore Our Solutions",
+      "Programming, simulation and commissioning of automotive painting robots and cobots — from first path to full production line.",
+    primary: "Quote Your Paint Line",
+    secondary: "See Paint Robotics",
     imageAlt:
       "Illustrative view of an industrial robot arm working in a production cell.",
     imageCaption: "Illustrative image.",
     anchors: [
+      { label: "Paint Line Programming", href: "#paint" },
       { label: "Robotics Integration", href: "#robotics" },
       { label: "Industrial Controls", href: "#controls" },
       { label: "Smart Manufacturing", href: "#intelligence" },
     ],
+  },
+  paint: {
+    eyebrow: "Our Specialty",
+    title: "Automotive Paint Line Robot Programming",
+    intro:
+      "We program, simulate and commission robotic paint cells for automotive body, bumper and component finishing — using the same painting robots and collaborative robots we work with every day.",
+    badges: ["Painting robots", "Collaborative robots (cobots)", "Offline programming", "Line tracking", "Color change"],
+    servicesTitle: "What we program",
+    services: [
+      {
+        icon: "bi-bezier2",
+        title: "Spray Path & Trajectory Programming",
+        description:
+          "Atomizer and spray-gun paths with controlled overlap, speed, distance and trigger points for even film build on body panels, bumpers and trim.",
+      },
+      {
+        icon: "bi-badge-3d",
+        title: "Offline Programming & Simulation",
+        description:
+          "Build and validate the cell virtually — reach, collisions, cycle time and coverage — before touching the production line.",
+      },
+      {
+        icon: "bi-palette2",
+        title: "Color Change & Paint System Integration",
+        description:
+          "Recipe-driven color change, flow and pressure control, and PLC handshakes with the paint kitchen, pumps and dosing equipment.",
+      },
+      {
+        icon: "bi-arrow-left-right",
+        title: "Conveyor Tracking & Opener Handling",
+        description:
+          "Synchronize robots with the moving line, plus door, hood and trunk opener sequences for interior and exterior coverage.",
+      },
+      {
+        icon: "bi-hand-index-thumb",
+        title: "Cobot Finishing Cells",
+        description:
+          "Collaborative robot programming for sanding, polishing, sealing, masking and touch-up where flexibility and operator safety matter.",
+      },
+      {
+        icon: "bi-speedometer2",
+        title: "Process Tuning & Quality Support",
+        description:
+          "On-line tuning of parameters to hit film-build and appearance targets, plus HMI recipes, backups and operator training.",
+      },
+    ],
+    flowTitle: "How a paint robot project runs",
+    flow: [
+      { title: "Survey", detail: "Parts, line speed, booth layout, robot platform and quality targets." },
+      { title: "Simulate", detail: "Virtual cell, reach checks, cycle time and coverage." },
+      { title: "Program", detail: "Paths, color-change and I/O logic, recipes and safety interlocks." },
+      { title: "Tune on line", detail: "Spray parameters, film build and cycle optimization." },
+      { title: "Train & Support", detail: "Operator training, documentation and ongoing remote or on-site help." },
+    ],
+    note:
+      "Explosion-proof and booth safety requirements are reviewed for each application with your equipment and safety teams.",
+    cta: "Talk to a Paint Robot Programmer",
+    ctaSecondary: "Request Cobot Finishing Quote",
+    visualAlt: "Animated illustration of a painting robot spraying a car body on a conveyor.",
   },
   solutions: {
     title: "Engineering Solutions for the Factory Floor and Beyond",
@@ -184,7 +247,7 @@ export const en = {
     items: [
       {
         title: "Automotive",
-        examples: "Robotic assembly, machine tending, and in-line inspection.",
+        examples: "Paint line robot programming, cobot finishing, robotic assembly and in-line inspection.",
         icon: "bi-car-front",
       },
       {

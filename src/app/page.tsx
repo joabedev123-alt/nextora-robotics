@@ -4,6 +4,8 @@ import { Footer } from "@/components/Footer";
 import { ContactForm } from "@/components/ContactForm";
 import { ContactCta } from "@/components/ContactCta";
 import { ContactIntentProvider } from "@/components/ContactIntent";
+import { PaintLine } from "@/components/PaintLine";
+import { Reveal } from "@/components/Reveal";
 import { Projects } from "@/components/Projects";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import {
@@ -86,6 +88,8 @@ export default function HomePage() {
             ))}
           </div>
         </div>
+
+        <PaintLine />
 
         <section id="solutions" className="section">
           <div className="container">
@@ -327,6 +331,7 @@ export default function HomePage() {
         </section>
       </main>
       <Footer />
+      <Reveal />
       <WhatsAppButton />
     </ContactIntentProvider>
   );

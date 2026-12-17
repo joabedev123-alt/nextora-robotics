@@ -10,6 +10,7 @@ const copy = getCopy();
 
 const sectionIds = [
   "home",
+  "paint",
   "solutions",
   "robotics",
   "controls",
@@ -101,6 +102,7 @@ export function Header() {
   }
 
   const links = [
+    { href: "#paint", id: "paint", label: copy.nav.paint },
     { href: "#industries", id: "industries", label: copy.nav.industries },
     { href: "#capabilities", id: "capabilities", label: copy.nav.capabilities },
     ...(showProjects ? [{ href: "#projects", id: "projects", label: copy.nav.projects }] : []),
