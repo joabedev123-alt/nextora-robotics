@@ -1,7 +1,18 @@
-import { ContactCta } from "./ContactCta";
+import fs from "node:fs";
+import path from "node:path";
+import Image from "next/image";
 import { getCopy } from "@/content";
 
 const copy = getCopy().paint;
+
+/** Drop a real photo at public/images/paint-robot.(webp|jpg|jpeg|png) and it replaces the illustration. */
+function findPhoto() {
+  for (const ext of ["webp", "jpg", "jpeg", "png"]) {
+    const file = `paint-robot.${ext}`;
+    if (fs.existsSync(path.join(process.cwd(), "public", "images", file))) return `/images/${file}`;
+  }
+  return null;
+}
 
 function PaintCell() {
   return (
@@ -62,6 +73,7 @@ function PaintCell() {
 }
 
 export function PaintLine() {
+  const photo = findPhoto();
   return (
     <section id="paint" className="section paint-section">
       <div className="container">
@@ -75,17 +87,20 @@ export function PaintLine() {
                 <li key={badge}>{badge}</li>
               ))}
             </ul>
-            <div className="hero-actions">
-              <ContactCta className="btn btn-hot" intent="Request a Quote" service="Automotive Paint Robot Programming">
-                {copy.cta}
-              </ContactCta>
-              <ContactCta className="btn btn-secondary" intent="Request a Quote" service="Cobot Finishing (Sanding, Polishing, Sealing)">
-                {copy.ctaSecondary}
-              </ContactCta>
-            </div>
           </div>
           <figure className="paint-visual">
-            <PaintCell />
+            {photo ? (
+              <Image
+                src={photo}
+                alt={copy.photoAlt}
+                width={1400}
+                height={934}
+                sizes="(max-width: 1023px) 100vw, 50vw"
+                className="paint-photo"
+              />
+            ) : (
+              <PaintCell />
+            )}
           </figure>
         </div>
 

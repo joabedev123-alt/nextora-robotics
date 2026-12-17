@@ -62,7 +62,7 @@ export const en = {
     primary: "Quote Your Paint Line",
     secondary: "See Paint Robotics",
     imageAlt:
-      "Illustrative view of an industrial robot arm working in a production cell.",
+      "Illustrative view of industrial robots working on a car body on an automotive production line.",
     imageCaption: "Illustrative image.",
     anchors: [
       { label: "Paint Line Programming", href: "#paint" },
@@ -126,8 +126,7 @@ export const en = {
     ],
     note:
       "Explosion-proof and booth safety requirements are reviewed for each application with your equipment and safety teams.",
-    cta: "Talk to a Paint Robot Programmer",
-    ctaSecondary: "Request Cobot Finishing Quote",
+    photoAlt: "Illustrative industrial robot cell on an automotive production line.",
     visualAlt: "Animated illustration of a painting robot spraying a car body on a conveyor.",
   },
   solutions: {
